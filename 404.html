@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=/demo/day-planner/">
+<title>Day Planner</title>
+<style>html,body{margin:0;height:100%}body{font-family:system-ui,sans-serif;background:#f2f4fa;color:#0e1530;display:flex;align-items:center;justify-content:center;text-align:center}a{color:#3451e8}</style>
+</head><body>
+<p style="padding:24px">Opening your planner&hellip;<br><a id="go" href="/demo/day-planner/">click here</a> if it doesn't.</p>
+<script>(function () {
+  var p = location.pathname, t = "demo/day-planner", i = p.indexOf(t);
+  var target = i > -1 ? p.slice(0, i + t.length) + "/" : "/demo/day-planner/";
+  var a = document.getElementById("go");
+  if (a) a.href = target;
+  setTimeout(function () { location.replace(target); }, 0);
+})();</script>
+</body></html>
